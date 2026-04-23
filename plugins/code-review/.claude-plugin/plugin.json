@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "code-review",
+  "version": "1.0.0",
+  "description": "Automated code review with best practices and security checks",
+  "author": "Sample Marketplace",
+  "skills": [
+    {
+      "name": "review",
+      "description": "Review staged or changed code for quality, security, and best practices",
+      "path": "skills/review.md"
+    },
+    {
+      "name": "security-check",
+      "description": "Run a focused security review on the current changes",
+      "path": "skills/security-check.md"
+    }
+  ]
+}

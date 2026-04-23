@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "git-workflow",
+  "version": "1.0.0",
+  "description": "Git workflow automation: smart commits, PR creation, branch management",
+  "author": "Sample Marketplace",
+  "skills": [
+    {
+      "name": "smart-commit",
+      "description": "Analyze staged changes and generate a conventional commit message",
+      "path": "skills/smart-commit.md"
+    },
+    {
+      "name": "create-pr",
+      "description": "Create a pull request with auto-generated title and description",
+      "path": "skills/create-pr.md"
+    }
+  ]
+}

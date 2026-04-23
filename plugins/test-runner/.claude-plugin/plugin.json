@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "test-runner",
+  "version": "1.0.0",
+  "description": "Test generation and execution assistant for unit and integration tests",
+  "author": "Sample Marketplace",
+  "skills": [
+    {
+      "name": "gen-tests",
+      "description": "Generate unit tests for the specified file or function",
+      "path": "skills/gen-tests.md"
+    },
+    {
+      "name": "test-coverage",
+      "description": "Analyze test coverage and suggest missing test cases",
+      "path": "skills/test-coverage.md"
+    }
+  ]
+}

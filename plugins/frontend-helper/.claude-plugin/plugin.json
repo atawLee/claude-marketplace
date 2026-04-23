@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "frontend-helper",
+  "version": "1.0.0",
+  "description": "Frontend development assistant for React, Vue, CSS with design best practices",
+  "author": "Sample Marketplace",
+  "skills": [
+    {
+      "name": "component-gen",
+      "description": "Generate a React or Vue component with proper structure and types",
+      "path": "skills/component-gen.md"
+    },
+    {
+      "name": "design-review",
+      "description": "Review UI components for accessibility, responsiveness, and design quality",
+      "path": "skills/design-review.md"
+    }
+  ]
+}

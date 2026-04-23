@@ -1,0 +1,59 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sample-claude-marketplace",
+  "description": "A sample Claude Code plugin marketplace with useful development tools",
+  "owner": {
+    "name": "Sample Marketplace",
+    "email": "jonghoon.1738@gmail.com"
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "homepage": "https://github.com/sample/claude-marketplace"
+  },
+  "plugins": [
+    {
+      "name": "code-review",
+      "description": "Automated code review with best practices and security checks",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "repo": "sample/claude-marketplace",
+        "path": "plugins/code-review"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "name": "git-workflow",
+      "description": "Git workflow automation: smart commits, PR creation, branch management",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "repo": "sample/claude-marketplace",
+        "path": "plugins/git-workflow"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "name": "frontend-helper",
+      "description": "Frontend development assistant for React, Vue, CSS with design best practices",
+      "category": "frontend",
+      "source": {
+        "source": "git-subdir",
+        "repo": "sample/claude-marketplace",
+        "path": "plugins/frontend-helper"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-runner",
+      "description": "Test generation and execution assistant for unit and integration tests",
+      "category": "testing",
+      "source": {
+        "source": "git-subdir",
+        "repo": "sample/claude-marketplace",
+        "path": "plugins/test-runner"
+      },
+      "version": "1.0.0"
+    }
+  ]
+}
